@@ -29,6 +29,40 @@ El objetivo es implementar un modelo de aprendizaje capaz de identificar y clasi
 - Pillow
 - Roboflow
 - Google Colab
+  
+## Configuración del entorno de entrenamiento
+
+Para el entrenamiento del modelo ResNet50 se establecieron
+los siguientes parámetros, con el propósito de garantizar
+la reproducibilidad del experimento.
+
+| Parámetro | Configuración |
+|---|---|
+| Semilla (Seed) | 42 |
+| Épocas (Epochs) | 10 |
+| Batch size | 8 |
+| Tamaño de imagen | 632 × 632 píxeles |
+| Tasa de aprendizaje (Learning rate) | 0.00001 (1e-5) |
+
+### Cantidad de imágenes por raza bovina
+
+| Raza bovina | Cantidad de imágenes |
+|---|---:|
+| Guernsey cattle | 200 |
+| Hereford | 200 |
+| Jersey | 196 |
+| Holstein | 192 |
+| Overo Colorado | 182 |
+| **Total** | **970** |
+
+### Distribución del conjunto de datos
+
+| Conjunto | Porcentaje |
+|---|---:|
+| Entrenamiento | 70 % |
+| Validación y prueba | 30 % |
+| Total | 100 % |
+
 
 ## Acceso al conjunto de datos
 
