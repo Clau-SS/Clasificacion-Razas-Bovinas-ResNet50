@@ -123,7 +123,7 @@ El modelo se evalúa utilizando las métricas de accuracy, precision, recall y F
 
 ### Matriz de confusión
 
-![Matriz de confusión](Matriz_Confusion.png)
+![Matriz de confusión](Matriz_confusion.png)
 
 ### Métricas de clasificación
 
