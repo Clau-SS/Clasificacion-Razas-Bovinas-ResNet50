@@ -1,6 +1,5 @@
 # Clasificacion-Razas-Bovinas-ResNet50
 Clasificación de cinco razas bovinas mediante técnicas de visión por computadora y aprendizaje, utilizando ResNet50, Transfer Learning, PyTorch y OpenCV.
-# Clasificación de Razas Bovinas mediante ResNet50
 
 ## Descripción del proyecto
 
@@ -121,6 +120,14 @@ Si se dispone de los pesos del modelo previamente entrenado, es posible realizar
 ## Resultados
 
 El modelo se evalúa utilizando las métricas de accuracy, precision, recall y F1-score, junto con una matriz de confusión que permite identificar los errores de clasificación.
+
+### Matriz de confusión
+
+![Matriz de confusión](Matriz_Confusion.png)
+
+### Métricas de clasificación
+
+![Métricas de clasificación](Metricas.png)
 
 ## Limitaciones
 
