@@ -126,3 +126,15 @@ El modelo se evalúa utilizando las métricas de accuracy, precision, recall y F
 
 El modelo puede presentar dificultades al clasificar razas con características físicas similares o imágenes capturadas bajo condiciones diferentes a las presentes en el conjunto de entrenamiento.
 
+## Ejemplo 
+
+A continuación, se presenta un ejemplo de clasificación 
+realizado con el modelo ResNet50 sobre una imagen externa 
+al conjunto de datos original.
+
+Mediante OpenCV se visualiza la raza bovina predicha 
+y su correspondiente porcentaje de confianza.
+
+![Resultado](Prueba.png)
+
+
